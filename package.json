@@ -1,0 +1,7 @@
+{
+  "name": "repro-root",
+  "private": true,
+  "dependencies": {
+    "chalk": "4.1.2"
+  }
+}

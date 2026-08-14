@@ -1,0 +1,8 @@
+{
+  "name": "app",
+  "private": true,
+  "scripts": {
+    "node-path": "node -p \"process.env.NODE_PATH\"",
+    "check": "node -e \"require('ansi-styles'); console.log('resolved ok')\""
+  }
+}
